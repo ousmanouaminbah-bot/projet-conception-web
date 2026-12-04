@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Journaux
+*.log
+
+# Dépendances Node.js
+node_modules/
